@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T17:57:49.744Z",
+  "generatedAt": "2026-12-10T08:51:43.442Z",
   "mode": "live-public-feeds",
   "feedHealth": {
-    "refreshedAt": "2026-12-09T17:57:49.744Z",
+    "refreshedAt": "2026-12-10T08:51:43.442Z",
     "fallbackCount": 1,
     "warnings": [
       "MBB quote: Fetch failed 404 for https://stooq.com/q/l/?s=mbb.us&i=d; no valid cached quote is available."
@@ -34,20 +34,20 @@
     "spreadTone": "Stable",
     "news": [
       {
+        "title": "Federal Reserve issues FOMC statement",
+        "detail": "Monetary Policy - Dec 9, 2026"
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "detail": "Monetary Policy - Dec 9, 2026"
+      },
+      {
         "title": "Federal Reserve Board announces approval of application by First Bancorp",
         "detail": "Orders on Banking Applications - Dec 4, 2026"
       },
       {
         "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
         "detail": "Other Announcements - Dec 1, 2026"
-      },
-      {
-        "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-        "detail": "Banking and Consumer Regulatory Policy - Nov 25, 2026"
-      },
-      {
-        "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-        "detail": "Banking and Consumer Regulatory Policy - Nov 25, 2026"
       }
     ],
     "alerts": [
@@ -142,11 +142,26 @@
     "mbsProxyRaw": null,
     "latestObservationDates": {
       "mortgageRate": "2026-12-03",
-      "treasury10Y": "2026-12-07",
+      "treasury10Y": "2026-12-08",
       "mbsProxy": null
     }
   },
   "alertHistory": [
+    {
+      "generatedAt": "2026-12-10T08:51:43.442Z",
+      "level": "Float",
+      "label": "Live bias",
+      "detail": "No live lock trigger is active from the public feed rules.",
+      "riskActive": false,
+      "metrics": {
+        "rate": "7.21%",
+        "rateDelta": "0.00 vs prior week",
+        "treasury": "5.01%",
+        "treasuryDelta": "0.00 today",
+        "mbsPrice": "Unavailable",
+        "mbsDelta": "No quote"
+      }
+    },
     {
       "generatedAt": "2026-12-09T17:57:49.744Z",
       "level": "Float",
@@ -269,21 +284,6 @@
     },
     {
       "generatedAt": "2026-12-05T17:15:25.837Z",
-      "level": "Watch",
-      "label": "Live bias",
-      "detail": "No live lock trigger is active from the public feed rules.",
-      "riskActive": false,
-      "metrics": {
-        "rate": "7.21%",
-        "rateDelta": "0.00 vs prior week",
-        "treasury": "5.08%",
-        "treasuryDelta": "+0.01 today",
-        "mbsPrice": "Unavailable",
-        "mbsDelta": "No quote"
-      }
-    },
-    {
-      "generatedAt": "2026-12-05T07:55:30.716Z",
       "level": "Watch",
       "label": "Live bias",
       "detail": "No live lock trigger is active from the public feed rules.",
