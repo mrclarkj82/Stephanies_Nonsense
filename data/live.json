@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T08:51:43.442Z",
+  "generatedAt": "2026-12-11T05:55:34.799Z",
   "mode": "live-public-feeds",
   "feedHealth": {
-    "refreshedAt": "2026-12-10T08:51:43.442Z",
+    "refreshedAt": "2026-12-11T05:55:34.799Z",
     "fallbackCount": 1,
     "warnings": [
       "MBB quote: Fetch failed 404 for https://stooq.com/q/l/?s=mbb.us&i=d; no valid cached quote is available."
@@ -19,20 +19,24 @@
     "demographics": "U.S. Census ACS 5-year profile"
   },
   "dashboard": {
-    "rate": "7.21%",
-    "rateDelta": "0.00 vs prior week",
+    "rate": "7.23%",
+    "rateDelta": "+0.02 vs prior week",
     "mbsPrice": "Unavailable",
     "mbsDelta": "No quote",
-    "treasury": "5.01%",
-    "treasuryDelta": "0.00 today",
-    "volatility": "Calm",
-    "narrative": "The latest FRED 30-year mortgage average is 7.21%, 0.00 from the prior reading. The 10-year Treasury is 5.01%, 0.00 from the prior observation. The public MBS proxy quote is unavailable. No lock trigger is active from the live public-feed rule.",
-    "driver": "Treasury yield pressure",
+    "treasury": "4.92%",
+    "treasuryDelta": "-0.09 today",
+    "volatility": "Moderate",
+    "narrative": "The latest FRED 30-year mortgage average is 7.23%, +0.02 from the prior reading. The 10-year Treasury is 4.92%, -0.09 from the prior observation. The public MBS proxy quote is unavailable. No lock trigger is active from the live public-feed rule.",
+    "driver": "Treasury yield relief",
     "riskWindow": "Refreshes from public feeds on the scheduled GitHub Action",
     "coupon": "MBB ETF proxy",
     "priceChange": "No quote",
     "spreadTone": "Stable",
     "news": [
+      {
+        "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+        "detail": "Banking and Consumer Regulatory Policy - Dec 10, 2026"
+      },
       {
         "title": "Federal Reserve issues FOMC statement",
         "detail": "Monetary Policy - Dec 9, 2026"
@@ -44,10 +48,6 @@
       {
         "title": "Federal Reserve Board announces approval of application by First Bancorp",
         "detail": "Orders on Banking Applications - Dec 4, 2026"
-      },
-      {
-        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-        "detail": "Other Announcements - Dec 1, 2026"
       }
     ],
     "alerts": [
@@ -59,12 +59,12 @@
       {
         "level": "Watch",
         "label": "10Y Treasury",
-        "detail": "Latest DGS10 is 5.01%, 0.00 from prior observation."
+        "detail": "Latest DGS10 is 4.92%, -0.09 from prior observation."
       },
       {
         "level": "Watch",
         "label": "Mortgage rate",
-        "detail": "Freddie/FRED 30-year average is 7.21%, 0.00 from prior week."
+        "detail": "Freddie/FRED 30-year average is 7.23%, +0.02 from prior week."
       }
     ],
     "riskTrigger": {
@@ -74,10 +74,6 @@
       "detail": "Live public data does not currently meet the lock-risk rule."
     },
     "trend": [
-      {
-        "date": "2026-08-20",
-        "value": 6.65
-      },
       {
         "date": "2026-08-27",
         "value": 6.66
@@ -137,16 +133,35 @@
       {
         "date": "2026-12-03",
         "value": 7.21
+      },
+      {
+        "date": "2026-12-10",
+        "value": 7.23
       }
     ],
     "mbsProxyRaw": null,
     "latestObservationDates": {
-      "mortgageRate": "2026-12-03",
-      "treasury10Y": "2026-12-08",
+      "mortgageRate": "2026-12-10",
+      "treasury10Y": "2026-12-09",
       "mbsProxy": null
     }
   },
   "alertHistory": [
+    {
+      "generatedAt": "2026-12-11T05:55:34.799Z",
+      "level": "Float",
+      "label": "Live bias",
+      "detail": "No live lock trigger is active from the public feed rules.",
+      "riskActive": false,
+      "metrics": {
+        "rate": "7.23%",
+        "rateDelta": "+0.02 vs prior week",
+        "treasury": "4.92%",
+        "treasuryDelta": "-0.09 today",
+        "mbsPrice": "Unavailable",
+        "mbsDelta": "No quote"
+      }
+    },
     {
       "generatedAt": "2026-12-10T08:51:43.442Z",
       "level": "Float",
@@ -269,21 +284,6 @@
     },
     {
       "generatedAt": "2026-12-06T01:44:17.669Z",
-      "level": "Watch",
-      "label": "Live bias",
-      "detail": "No live lock trigger is active from the public feed rules.",
-      "riskActive": false,
-      "metrics": {
-        "rate": "7.21%",
-        "rateDelta": "0.00 vs prior week",
-        "treasury": "5.08%",
-        "treasuryDelta": "+0.01 today",
-        "mbsPrice": "Unavailable",
-        "mbsDelta": "No quote"
-      }
-    },
-    {
-      "generatedAt": "2026-12-05T17:15:25.837Z",
       "level": "Watch",
       "label": "Live bias",
       "detail": "No live lock trigger is active from the public feed rules.",
