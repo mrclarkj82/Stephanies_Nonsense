@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T19:35:25.467Z",
+  "generatedAt": "2026-12-16T09:12:32.333Z",
   "mode": "live-public-feeds",
   "feedHealth": {
-    "refreshedAt": "2026-12-15T19:35:25.467Z",
+    "refreshedAt": "2026-12-16T09:12:32.333Z",
     "fallbackCount": 1,
     "warnings": [
       "MBB quote: Fetch failed 404 for https://stooq.com/q/l/?s=mbb.us&i=d; no valid cached quote is available."
@@ -23,10 +23,10 @@
     "rateDelta": "+0.02 vs prior week",
     "mbsPrice": "Unavailable",
     "mbsDelta": "No quote",
-    "treasury": "4.88%",
-    "treasuryDelta": "-0.05 today",
-    "volatility": "Moderate",
-    "narrative": "The latest FRED 30-year mortgage average is 7.23%, +0.02 from the prior reading. The 10-year Treasury is 4.88%, -0.05 from the prior observation. The public MBS proxy quote is unavailable. No lock trigger is active from the live public-feed rule.",
+    "treasury": "4.86%",
+    "treasuryDelta": "-0.02 today",
+    "volatility": "Calm",
+    "narrative": "The latest FRED 30-year mortgage average is 7.23%, +0.02 from the prior reading. The 10-year Treasury is 4.86%, -0.02 from the prior observation. The public MBS proxy quote is unavailable. No lock trigger is active from the live public-feed rule.",
     "driver": "Treasury yield relief",
     "riskWindow": "Refreshes from public feeds on the scheduled GitHub Action",
     "coupon": "MBB ETF proxy",
@@ -59,7 +59,7 @@
       {
         "level": "Watch",
         "label": "10Y Treasury",
-        "detail": "Latest DGS10 is 4.88%, -0.05 from prior observation."
+        "detail": "Latest DGS10 is 4.86%, -0.02 from prior observation."
       },
       {
         "level": "Watch",
@@ -142,11 +142,26 @@
     "mbsProxyRaw": null,
     "latestObservationDates": {
       "mortgageRate": "2026-12-10",
-      "treasury10Y": "2026-12-11",
+      "treasury10Y": "2026-12-14",
       "mbsProxy": null
     }
   },
   "alertHistory": [
+    {
+      "generatedAt": "2026-12-16T09:12:32.333Z",
+      "level": "Float",
+      "label": "Live bias",
+      "detail": "No live lock trigger is active from the public feed rules.",
+      "riskActive": false,
+      "metrics": {
+        "rate": "7.23%",
+        "rateDelta": "+0.02 vs prior week",
+        "treasury": "4.86%",
+        "treasuryDelta": "-0.02 today",
+        "mbsPrice": "Unavailable",
+        "mbsDelta": "No quote"
+      }
+    },
     {
       "generatedAt": "2026-12-15T19:35:25.467Z",
       "level": "Float",
@@ -281,21 +296,6 @@
         "mbsPrice": "Unavailable",
         "mbsDelta": "No quote"
       }
-    },
-    {
-      "generatedAt": "2026-12-09T01:53:12.772Z",
-      "level": "Float",
-      "label": "Live bias",
-      "detail": "No live lock trigger is active from the public feed rules.",
-      "riskActive": false,
-      "metrics": {
-        "rate": "7.21%",
-        "rateDelta": "0.00 vs prior week",
-        "treasury": "5.01%",
-        "treasuryDelta": "0.00 today",
-        "mbsPrice": "Unavailable",
-        "mbsDelta": "No quote"
-      }
     }
   ],
   "reports": {
@@ -304,58 +304,58 @@
         "name": "Austin 78704, TX",
         "marketType": "zip",
         "source": "Live public feeds",
-        "medianHomePrice": 718254,
-        "latestHomeValueDate": "2026-10-31",
-        "appreciation1Y": -1,
-        "appreciation5Y": -12.9,
+        "medianHomePrice": 709394,
+        "latestHomeValueDate": "2026-11-30",
+        "appreciation1Y": -0.8,
+        "appreciation5Y": -13.9,
         "inventoryMonths": null,
-        "inventoryLevel": "346 active listings",
-        "latestInventoryDate": "2026-10-31",
+        "inventoryLevel": "327 active listings",
+        "latestInventoryDate": "2026-11-30",
         "affordabilityIndex": null,
         "jobGrowth": "Census labor profile unavailable",
         "demographics": "Census profile unavailable",
         "history": [
           {
             "year": "2020",
-            "value": 632324
+            "value": 624313
           },
           {
             "year": "2021",
-            "value": 847889
+            "value": 837147
           },
           {
             "year": "2022",
-            "value": 920323
+            "value": 908663
           },
           {
             "year": "2023",
-            "value": 814002
+            "value": 803689
           },
           {
             "year": "2024",
-            "value": 761832
+            "value": 752180
           },
           {
             "year": "2025",
-            "value": 720774
+            "value": 711642
           },
           {
             "year": "2026",
-            "value": 718254
+            "value": 709394
           }
         ],
         "forecast": [
           {
-            "year": "2026-11",
-            "value": -0.8
+            "year": "2026-12",
+            "value": -0.6
           },
           {
-            "year": "2027-01",
-            "value": -2.1
+            "year": "2027-02",
+            "value": -1.5
           },
           {
-            "year": "2027-10",
-            "value": -2.9
+            "year": "2027-11",
+            "value": -3.6
           }
         ],
         "sourceNotes": [
@@ -368,58 +368,58 @@
         "name": "Beverly Hills 90210, CA",
         "marketType": "zip",
         "source": "Live public feeds",
-        "medianHomePrice": 5375747,
-        "latestHomeValueDate": "2026-10-31",
-        "appreciation1Y": 9.5,
-        "appreciation5Y": 6.2,
+        "medianHomePrice": 5297045,
+        "latestHomeValueDate": "2026-11-30",
+        "appreciation1Y": 7.8,
+        "appreciation5Y": 4.9,
         "inventoryMonths": null,
-        "inventoryLevel": "165 active listings",
-        "latestInventoryDate": "2026-10-31",
+        "inventoryLevel": "159 active listings",
+        "latestInventoryDate": "2026-11-30",
         "affordabilityIndex": null,
         "jobGrowth": "Census labor profile unavailable",
         "demographics": "Census profile unavailable",
         "history": [
           {
             "year": "2020",
-            "value": 4584766
+            "value": 4508755
           },
           {
             "year": "2021",
-            "value": 5239025
+            "value": 5152167
           },
           {
             "year": "2022",
-            "value": 5473411
+            "value": 5382667
           },
           {
             "year": "2023",
-            "value": 5428398
+            "value": 5338400
           },
           {
             "year": "2024",
-            "value": 5021294
+            "value": 4938046
           },
           {
             "year": "2025",
-            "value": 5089375
+            "value": 5004998
           },
           {
             "year": "2026",
-            "value": 5375747
+            "value": 5297045
           }
         ],
         "forecast": [
           {
-            "year": "2026-11",
-            "value": -0.7
+            "year": "2026-12",
+            "value": -0.6
           },
           {
-            "year": "2027-01",
-            "value": -0.8
+            "year": "2027-02",
+            "value": 0.3
           },
           {
-            "year": "2027-10",
-            "value": 1.4
+            "year": "2027-11",
+            "value": 1.1
           }
         ],
         "sourceNotes": [
@@ -432,44 +432,44 @@
         "name": "Orange County, CA",
         "marketType": "county",
         "source": "Live public feeds",
-        "medianHomePrice": 1173064,
-        "latestHomeValueDate": "2026-10-31",
-        "appreciation1Y": 3.2,
-        "appreciation5Y": 35.5,
+        "medianHomePrice": 1170365,
+        "latestHomeValueDate": "2026-11-30",
+        "appreciation1Y": 2.8,
+        "appreciation5Y": 33.8,
         "inventoryMonths": null,
-        "inventoryLevel": "6,567 active listings",
-        "latestInventoryDate": "2026-10-31",
+        "inventoryLevel": "6,214 active listings",
+        "latestInventoryDate": "2026-11-30",
         "affordabilityIndex": null,
         "jobGrowth": "Census labor profile unavailable",
         "demographics": "Census profile unavailable",
         "history": [
           {
             "year": "2020",
-            "value": 773792
+            "value": 771825
           },
           {
             "year": "2021",
-            "value": 891764
+            "value": 889497
           },
           {
             "year": "2022",
-            "value": 985367
+            "value": 982862
           },
           {
             "year": "2023",
-            "value": 1060614
+            "value": 1057917
           },
           {
             "year": "2024",
-            "value": 1149045
+            "value": 1146124
           },
           {
             "year": "2025",
-            "value": 1146645
+            "value": 1143730
           },
           {
             "year": "2026",
-            "value": 1173064
+            "value": 1170365
           }
         ],
         "forecast": [
