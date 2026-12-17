@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T15:08:08.619Z",
+  "generatedAt": "2026-12-17T20:36:09.468Z",
   "mode": "live-public-feeds",
   "feedHealth": {
-    "refreshedAt": "2026-12-17T15:08:08.619Z",
+    "refreshedAt": "2026-12-17T20:36:09.468Z",
     "fallbackCount": 1,
     "warnings": [
       "MBB quote: Fetch failed 404 for https://stooq.com/q/l/?s=mbb.us&i=d; no valid cached quote is available."
@@ -19,14 +19,14 @@
     "demographics": "U.S. Census ACS 5-year profile"
   },
   "dashboard": {
-    "rate": "7.23%",
-    "rateDelta": "+0.02 vs prior week",
+    "rate": "7.15%",
+    "rateDelta": "-0.08 vs prior week",
     "mbsPrice": "Unavailable",
     "mbsDelta": "No quote",
     "treasury": "4.84%",
     "treasuryDelta": "-0.02 today",
     "volatility": "Calm",
-    "narrative": "The latest FRED 30-year mortgage average is 7.23%, +0.02 from the prior reading. The 10-year Treasury is 4.84%, -0.02 from the prior observation. The public MBS proxy quote is unavailable. No lock trigger is active from the live public-feed rule.",
+    "narrative": "The latest FRED 30-year mortgage average is 7.15%, -0.08 from the prior reading. The 10-year Treasury is 4.84%, -0.02 from the prior observation. The public MBS proxy quote is unavailable. No lock trigger is active from the live public-feed rule.",
     "driver": "Treasury yield relief",
     "riskWindow": "Refreshes from public feeds on the scheduled GitHub Action",
     "coupon": "MBB ETF proxy",
@@ -34,20 +34,20 @@
     "spreadTone": "Stable",
     "news": [
       {
+        "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+        "detail": "Banking and Consumer Regulatory Policy - Dec 17, 2026"
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+        "detail": "Enforcement Actions - Dec 17, 2026"
+      },
+      {
+        "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+        "detail": "Enforcement Actions - Dec 17, 2026"
+      },
+      {
         "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
         "detail": "Enforcement Actions - Dec 11, 2026"
-      },
-      {
-        "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-        "detail": "Banking and Consumer Regulatory Policy - Dec 10, 2026"
-      },
-      {
-        "title": "Federal Reserve issues FOMC statement",
-        "detail": "Monetary Policy - Dec 9, 2026"
-      },
-      {
-        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-        "detail": "Monetary Policy - Dec 9, 2026"
       }
     ],
     "alerts": [
@@ -64,7 +64,7 @@
       {
         "level": "Watch",
         "label": "Mortgage rate",
-        "detail": "Freddie/FRED 30-year average is 7.23%, +0.02 from prior week."
+        "detail": "Freddie/FRED 30-year average is 7.15%, -0.08 from prior week."
       }
     ],
     "riskTrigger": {
@@ -74,10 +74,6 @@
       "detail": "Live public data does not currently meet the lock-risk rule."
     },
     "trend": [
-      {
-        "date": "2026-08-27",
-        "value": 6.66
-      },
       {
         "date": "2026-09-03",
         "value": 6.71
@@ -137,16 +133,35 @@
       {
         "date": "2026-12-10",
         "value": 7.23
+      },
+      {
+        "date": "2026-12-17",
+        "value": 7.15
       }
     ],
     "mbsProxyRaw": null,
     "latestObservationDates": {
-      "mortgageRate": "2026-12-10",
+      "mortgageRate": "2026-12-17",
       "treasury10Y": "2026-12-15",
       "mbsProxy": null
     }
   },
   "alertHistory": [
+    {
+      "generatedAt": "2026-12-17T20:36:09.468Z",
+      "level": "Float",
+      "label": "Live bias",
+      "detail": "No live lock trigger is active from the public feed rules.",
+      "riskActive": false,
+      "metrics": {
+        "rate": "7.15%",
+        "rateDelta": "-0.08 vs prior week",
+        "treasury": "4.84%",
+        "treasuryDelta": "-0.02 today",
+        "mbsPrice": "Unavailable",
+        "mbsDelta": "No quote"
+      }
+    },
     {
       "generatedAt": "2026-12-17T15:08:08.619Z",
       "level": "Float",
@@ -269,21 +284,6 @@
     },
     {
       "generatedAt": "2026-12-12T19:43:54.655Z",
-      "level": "Watch",
-      "label": "Live bias",
-      "detail": "No live lock trigger is active from the public feed rules.",
-      "riskActive": false,
-      "metrics": {
-        "rate": "7.23%",
-        "rateDelta": "+0.02 vs prior week",
-        "treasury": "4.93%",
-        "treasuryDelta": "+0.01 today",
-        "mbsPrice": "Unavailable",
-        "mbsDelta": "No quote"
-      }
-    },
-    {
-      "generatedAt": "2026-12-12T01:34:14.866Z",
       "level": "Watch",
       "label": "Live bias",
       "detail": "No live lock trigger is active from the public feed rules.",
