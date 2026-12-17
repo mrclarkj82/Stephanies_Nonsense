@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T21:08:21.238Z",
+  "generatedAt": "2026-12-17T05:59:11.579Z",
   "mode": "live-public-feeds",
   "feedHealth": {
-    "refreshedAt": "2026-12-16T21:08:21.238Z",
+    "refreshedAt": "2026-12-17T05:59:11.579Z",
     "fallbackCount": 1,
     "warnings": [
-      "MBB quote: Fetch failed 404 for https://stooq.com/q/l/?s=mbb.us&i=d; no valid cached quote is available."
+      "MBB quote: fetch failed; no valid cached quote is available."
     ]
   },
   "sources": {
@@ -23,10 +23,10 @@
     "rateDelta": "+0.02 vs prior week",
     "mbsPrice": "Unavailable",
     "mbsDelta": "No quote",
-    "treasury": "4.86%",
+    "treasury": "4.84%",
     "treasuryDelta": "-0.02 today",
     "volatility": "Calm",
-    "narrative": "The latest FRED 30-year mortgage average is 7.23%, +0.02 from the prior reading. The 10-year Treasury is 4.86%, -0.02 from the prior observation. The public MBS proxy quote is unavailable. No lock trigger is active from the live public-feed rule.",
+    "narrative": "The latest FRED 30-year mortgage average is 7.23%, +0.02 from the prior reading. The 10-year Treasury is 4.84%, -0.02 from the prior observation. The public MBS proxy quote is unavailable. No lock trigger is active from the live public-feed rule.",
     "driver": "Treasury yield relief",
     "riskWindow": "Refreshes from public feeds on the scheduled GitHub Action",
     "coupon": "MBB ETF proxy",
@@ -59,7 +59,7 @@
       {
         "level": "Watch",
         "label": "10Y Treasury",
-        "detail": "Latest DGS10 is 4.86%, -0.02 from prior observation."
+        "detail": "Latest DGS10 is 4.84%, -0.02 from prior observation."
       },
       {
         "level": "Watch",
@@ -142,11 +142,26 @@
     "mbsProxyRaw": null,
     "latestObservationDates": {
       "mortgageRate": "2026-12-10",
-      "treasury10Y": "2026-12-14",
+      "treasury10Y": "2026-12-15",
       "mbsProxy": null
     }
   },
   "alertHistory": [
+    {
+      "generatedAt": "2026-12-17T05:59:11.579Z",
+      "level": "Float",
+      "label": "Live bias",
+      "detail": "No live lock trigger is active from the public feed rules.",
+      "riskActive": false,
+      "metrics": {
+        "rate": "7.23%",
+        "rateDelta": "+0.02 vs prior week",
+        "treasury": "4.84%",
+        "treasuryDelta": "-0.02 today",
+        "mbsPrice": "Unavailable",
+        "mbsDelta": "No quote"
+      }
+    },
     {
       "generatedAt": "2026-12-16T21:08:21.238Z",
       "level": "Float",
@@ -278,21 +293,6 @@
         "rateDelta": "+0.02 vs prior week",
         "treasury": "4.92%",
         "treasuryDelta": "-0.09 today",
-        "mbsPrice": "Unavailable",
-        "mbsDelta": "No quote"
-      }
-    },
-    {
-      "generatedAt": "2026-12-10T08:51:43.442Z",
-      "level": "Float",
-      "label": "Live bias",
-      "detail": "No live lock trigger is active from the public feed rules.",
-      "riskActive": false,
-      "metrics": {
-        "rate": "7.21%",
-        "rateDelta": "0.00 vs prior week",
-        "treasury": "5.01%",
-        "treasuryDelta": "0.00 today",
         "mbsPrice": "Unavailable",
         "mbsDelta": "No quote"
       }
