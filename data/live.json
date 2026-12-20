@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-20T05:10:39.517Z",
+  "generatedAt": "2026-12-20T14:35:58.903Z",
   "mode": "live-public-feeds",
   "feedHealth": {
-    "refreshedAt": "2026-12-20T05:10:39.517Z",
-    "fallbackCount": 2,
+    "refreshedAt": "2026-12-20T14:35:58.903Z",
+    "fallbackCount": 1,
     "warnings": [
-      "FRED mortgage rate: Fetch failed 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
       "MBB quote: Fetch failed 404 for https://stooq.com/q/l/?s=mbb.us&i=d; no valid cached quote is available."
     ]
   },
@@ -149,6 +148,21 @@
   },
   "alertHistory": [
     {
+      "generatedAt": "2026-12-20T14:35:58.903Z",
+      "level": "Lock",
+      "label": "Risk trigger",
+      "detail": "Live public feeds show rate or MBS proxy pressure. Consider locking near-term closings.",
+      "riskActive": true,
+      "metrics": {
+        "rate": "7.15%",
+        "rateDelta": "-0.08 vs prior week",
+        "treasury": "4.99%",
+        "treasuryDelta": "+0.09 today",
+        "mbsPrice": "Unavailable",
+        "mbsDelta": "No quote"
+      }
+    },
+    {
       "generatedAt": "2026-12-20T05:10:39.517Z",
       "level": "Lock",
       "label": "Risk trigger",
@@ -277,21 +291,6 @@
       "metrics": {
         "rate": "7.15%",
         "rateDelta": "-0.08 vs prior week",
-        "treasury": "4.84%",
-        "treasuryDelta": "-0.02 today",
-        "mbsPrice": "Unavailable",
-        "mbsDelta": "No quote"
-      }
-    },
-    {
-      "generatedAt": "2026-12-17T15:08:08.619Z",
-      "level": "Float",
-      "label": "Live bias",
-      "detail": "No live lock trigger is active from the public feed rules.",
-      "riskActive": false,
-      "metrics": {
-        "rate": "7.23%",
-        "rateDelta": "+0.02 vs prior week",
         "treasury": "4.84%",
         "treasuryDelta": "-0.02 today",
         "mbsPrice": "Unavailable",
