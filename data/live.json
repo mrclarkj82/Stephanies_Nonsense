@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T12:53:21.217Z",
+  "generatedAt": "2027-01-01T22:17:56.430Z",
   "mode": "live-public-feeds",
   "feedHealth": {
-    "refreshedAt": "2027-01-01T12:53:21.217Z",
+    "refreshedAt": "2027-01-01T22:17:56.430Z",
     "fallbackCount": 1,
     "warnings": [
-      "MBB quote: Fetch failed 404 for https://stooq.com/q/l/?s=mbb.us&i=d; no valid cached quote is available."
+      "MBB quote: fetch failed; no valid cached quote is available."
     ]
   },
   "sources": {
@@ -148,6 +148,21 @@
   },
   "alertHistory": [
     {
+      "generatedAt": "2027-01-01T22:17:56.430Z",
+      "level": "Float",
+      "label": "Live bias",
+      "detail": "No live lock trigger is active from the public feed rules.",
+      "riskActive": false,
+      "metrics": {
+        "rate": "7.25%",
+        "rateDelta": "+0.04 vs prior week",
+        "treasury": "5.06%",
+        "treasuryDelta": "-0.01 today",
+        "mbsPrice": "Unavailable",
+        "mbsDelta": "No quote"
+      }
+    },
+    {
       "generatedAt": "2027-01-01T12:53:21.217Z",
       "level": "Float",
       "label": "Live bias",
@@ -269,21 +284,6 @@
     },
     {
       "generatedAt": "2026-12-29T12:40:16.414Z",
-      "level": "Lock",
-      "label": "Risk trigger",
-      "detail": "Live public feeds show rate or MBS proxy pressure. Consider locking near-term closings.",
-      "riskActive": true,
-      "metrics": {
-        "rate": "7.21%",
-        "rateDelta": "+0.06 vs prior week",
-        "treasury": "5.04%",
-        "treasuryDelta": "+0.01 today",
-        "mbsPrice": "Unavailable",
-        "mbsDelta": "No quote"
-      }
-    },
-    {
-      "generatedAt": "2026-12-29T03:00:21.520Z",
       "level": "Lock",
       "label": "Risk trigger",
       "detail": "Live public feeds show rate or MBS proxy pressure. Consider locking near-term closings.",
